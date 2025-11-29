@@ -1,0 +1,76 @@
+body{
+    background-color: rgb(255, 252, 239);
+    
+}
+.box{
+    border: 1px white;
+    width: 800px;
+    height: 3000px;
+    background-color: rgb(255, 252, 239);
+    margin-left: 200px;
+    
+}
+.box h6{
+    margin-left: 200px;    
+}
+.rasm1{
+    border-radius: 5px;
+    margin-left: 250px;
+    position: relative;
+    margin-top: 100px;
+}
+.rasm2{
+    border-radius: 5px;
+    margin-left: 50px;
+}
+.rasm3{
+    border-radius: 5px;
+    margin-left: 45px;
+}
+
+.rasm4{
+    border-radius: 5px;
+    margin-left: 250px;
+    position: relative;
+    margin-top: 10px;
+}
+.rasm5{
+    border-radius: 5px;
+    margin-left: 50px;
+    
+  position: relative;
+  top: -80px; 
+}
+.rasm6{
+    border-radius: 5px;
+    margin-left: 45px;
+     position: relative;
+  top: -80px; 
+}
+.rasm7{
+    border-radius: 5px;
+    margin-left: 250px;
+    position: relative;
+    margin-top: 100px;
+}
+.rasm8{
+    border-radius: 5px;
+    margin-left: 50px;
+}
+.rasm9{
+    border-radius: 5px;
+    margin-left: 45px;
+}
+.yashil{
+    border: 1px rgb(4, 48, 4);
+    width: 1200px;
+    height: 644px;
+    background-color:rgb(5, 68, 52) ;
+}
+.chiziq{
+    border: 2px rgb(22, 153, 22);
+    width: 1200px;
+    height: 2px;
+    background-color:rgb(139, 156, 139) ;
+    margin-top: 240px;
+}
